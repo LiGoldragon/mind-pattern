@@ -1,56 +1,56 @@
-[ { { Knowledge astra Single.0 } «knowledge:astra:0.0.0.md» }
-  { { Knowledge book Single.0 } «knowledge:book:0.0.0.md» }
-  { { Knowledge chart-styling Single.0 } «knowledge:chart-styling:0.0.0.md» }
-  { { Knowledge claude-harness-nexus Single.0 } «knowledge:claude-harness-nexus:0.0.0.md» }
-  { { Knowledge codex-flow-start Single.0 } «knowledge:codex-flow-start:0.0.0.md» }
-  { { Knowledge codex-reset Single.0 } «knowledge:codex-reset:0.0.0.md» }
-  { { Knowledge context-strata Single.0 } «knowledge:context-strata:0.0.0.md» }
-  { { Knowledge criomos Single.0 } «knowledge:criomos:0.0.0.md» }
-  { { Knowledge criomos-deploy Single.0 } «knowledge:criomos-deploy:0.0.0.md» }
-  { { Knowledge development Single.0 } «knowledge:development:0.0.0.md» }
-  { { Knowledge ethos Single.0 } «knowledge:ethos:0.0.0.md» }
-  { { Knowledge fable Single.0 } «knowledge:fable:0.0.0.md» }
-  { { Knowledge flow-adoption Single.0 } «knowledge:flow-adoption:0.0.0.md» }
-  { { Knowledge haiku Single.0 } «knowledge:haiku:0.0.0.md» }
-  { { Knowledge lojix Single.0 } «knowledge:lojix:0.0.0.md» }
-  { { Knowledge luna Single.0 } «knowledge:luna:0.0.0.md» }
-  { { Knowledge model-descriptions Single.0 } «knowledge:model-descriptions:0.0.0.md» }
-  { { Knowledge nix-rust-builds Single.0 } «knowledge:nix-rust-builds:0.0.0.md» }
-  { { Knowledge notion Single.0 } «knowledge:notion:0.0.0.md» }
-  { { Knowledge handover Single.0 } «knowledge:handover:0.0.0.md» }
-  { { Knowledge offload Single.0 } «knowledge:offload:0.0.0.md» }
-  { { Knowledge opus Single.0 } «knowledge:opus:0.0.0.md» }
-  { { Knowledge orchestrate Single.0 } «knowledge:orchestrate:0.0.0.md» }
-  { { Knowledge pictures Single.0 } «knowledge:pictures:0.0.0.md» }
-  { { Knowledge psyche Single.0 } «knowledge:psyche:0.0.0.md» }
-  { { Knowledge repositories Single.0 } «knowledge:repositories:0.0.0.md» }
-  { { Knowledge root Single.0 } «knowledge:root:0.0.0.md» }
-  { { Knowledge sanskrit-vocabulary Single.0 } «knowledge:sanskrit-vocabulary:0.0.0.md» }
-  { { Knowledge search Single.0 } «knowledge:search:0.0.0.md» }
-  { { Knowledge secrets Single.0 } «knowledge:secrets:0.0.0.md» }
-  { { Knowledge sol Single.0 } «knowledge:sol:0.0.0.md» }
-  { { Knowledge sonnet Single.0 } «knowledge:sonnet:0.0.0.md» }
-  { { Knowledge terra Single.0 } «knowledge:terra:0.0.0.md» }
-  { { Knowledge vocabulary Single.0 } «knowledge:vocabulary:0.0.0.md» }
-  { { Knowledge visualizer-tools Single.0 } «knowledge:visualizer-tools:0.0.0.md» }
-  { { Role book-description Single.0 } «role:book-description:0.0.0.md» }
-  { { Role book-page-description Single.0 } «role:book-page-description:0.0.0.md» }
-  { { Role builder Single.0 } «role:builder:0.0.0.md» }
-  { { Role default-description Single.0 } «role:default-description:0.0.0.md» }
-  { { Role explorer-description Single.0 } «role:explorer-description:0.0.0.md» }
-  { { Role log-reader Single.0 } «role:log-reader:0.0.0.md» }
-  { { Role read-demanding-description Single.0 } «role:read-demanding-description:0.0.0.md» }
-  { { Role read-ordinary-description Single.0 } «role:read-ordinary-description:0.0.0.md» }
-  { { Role read-trivial-description Single.0 } «role:read-trivial-description:0.0.0.md» }
-  { { Role searcher Single.0 } «role:searcher:0.0.0.md» }
-  { { Role tester-description Single.0 } «role:tester-description:0.0.0.md» }
-  { { Role worker-description Single.0 } «role:worker-description:0.0.0.md» }
-  { { Role write-demanding-description Single.0 } «role:write-demanding-description:0.0.0.md» }
-  { { Role write-ordinary-description Single.0 } «role:write-ordinary-description:0.0.0.md» }
-  { { Role write-trivial-description Single.0 } «role:write-trivial-description:0.0.0.md» }
-  { { Notion delivery Single.0 } «notion:delivery:0.0.0.md» }
-  { { Notion faculty Single.0 } «notion:faculty:0.0.0.md» }
-  { { Notion extensible-enum Single.0 } «notion:extensible-enum:0.0.0.md» }
-  { { Notion heartbeat Single.0 } «notion:heartbeat:0.0.0.md» }
-  { { Notion codex-server Single.0 } «notion:codex-server:0.0.0.md» }
-  { { Notion message Single.0 } «notion:message:0.0.0.md» } ]
+[ { { Knowledge astra Number.{ 0 1 0 } } «knowledge:astra:0.1.0.md» }
+  { { Knowledge book Number.{ 0 1 0 } } «knowledge:book:0.1.0.md» }
+  { { Knowledge chart-styling Number.{ 0 1 0 } } «knowledge:chart-styling:0.1.0.md» }
+  { { Knowledge claude-harness-nexus Number.{ 0 1 0 } } «knowledge:claude-harness-nexus:0.1.0.md» }
+  { { Knowledge codex-flow-start Number.{ 0 1 0 } } «knowledge:codex-flow-start:0.1.0.md» }
+  { { Knowledge codex-reset Number.{ 0 1 0 } } «knowledge:codex-reset:0.1.0.md» }
+  { { Knowledge context-strata Number.{ 0 1 0 } } «knowledge:context-strata:0.1.0.md» }
+  { { Knowledge criomos Number.{ 0 1 0 } } «knowledge:criomos:0.1.0.md» }
+  { { Knowledge criomos-deploy Number.{ 0 1 0 } } «knowledge:criomos-deploy:0.1.0.md» }
+  { { Knowledge development Number.{ 0 1 0 } } «knowledge:development:0.1.0.md» }
+  { { Knowledge ethos Number.{ 0 1 0 } } «knowledge:ethos:0.1.0.md» }
+  { { Knowledge fable Number.{ 0 1 0 } } «knowledge:fable:0.1.0.md» }
+  { { Knowledge flow-adoption Number.{ 0 1 0 } } «knowledge:flow-adoption:0.1.0.md» }
+  { { Knowledge haiku Number.{ 0 1 0 } } «knowledge:haiku:0.1.0.md» }
+  { { Knowledge lojix Number.{ 0 1 0 } } «knowledge:lojix:0.1.0.md» }
+  { { Knowledge luna Number.{ 0 1 0 } } «knowledge:luna:0.1.0.md» }
+  { { Knowledge model-descriptions Number.{ 0 1 0 } } «knowledge:model-descriptions:0.1.0.md» }
+  { { Knowledge nix-rust-builds Number.{ 0 1 0 } } «knowledge:nix-rust-builds:0.1.0.md» }
+  { { Knowledge notion Number.{ 0 1 0 } } «knowledge:notion:0.1.0.md» }
+  { { Knowledge handover Number.{ 0 1 0 } } «knowledge:handover:0.1.0.md» }
+  { { Knowledge offload Number.{ 0 1 0 } } «knowledge:offload:0.1.0.md» }
+  { { Knowledge opus Number.{ 0 1 0 } } «knowledge:opus:0.1.0.md» }
+  { { Knowledge orchestrate Number.{ 0 1 0 } } «knowledge:orchestrate:0.1.0.md» }
+  { { Knowledge pictures Number.{ 0 1 0 } } «knowledge:pictures:0.1.0.md» }
+  { { Knowledge psyche Number.{ 0 1 0 } } «knowledge:psyche:0.1.0.md» }
+  { { Knowledge repositories Number.{ 0 1 0 } } «knowledge:repositories:0.1.0.md» }
+  { { Knowledge root Number.{ 0 1 0 } } «knowledge:root:0.1.0.md» }
+  { { Knowledge sanskrit-vocabulary Number.{ 0 1 0 } } «knowledge:sanskrit-vocabulary:0.1.0.md» }
+  { { Knowledge search Number.{ 0 1 0 } } «knowledge:search:0.1.0.md» }
+  { { Knowledge secrets Number.{ 0 1 0 } } «knowledge:secrets:0.1.0.md» }
+  { { Knowledge sol Number.{ 0 1 0 } } «knowledge:sol:0.1.0.md» }
+  { { Knowledge sonnet Number.{ 0 1 0 } } «knowledge:sonnet:0.1.0.md» }
+  { { Knowledge terra Number.{ 0 1 0 } } «knowledge:terra:0.1.0.md» }
+  { { Knowledge vocabulary Number.{ 0 1 0 } } «knowledge:vocabulary:0.1.0.md» }
+  { { Knowledge visualizer-tools Number.{ 0 1 0 } } «knowledge:visualizer-tools:0.1.0.md» }
+  { { Role book-description Number.{ 0 1 0 } } «role:book-description:0.1.0.md» }
+  { { Role book-page-description Number.{ 0 1 0 } } «role:book-page-description:0.1.0.md» }
+  { { Role builder Number.{ 0 1 0 } } «role:builder:0.1.0.md» }
+  { { Role default-description Number.{ 0 1 0 } } «role:default-description:0.1.0.md» }
+  { { Role explorer-description Number.{ 0 1 0 } } «role:explorer-description:0.1.0.md» }
+  { { Role log-reader Number.{ 0 1 0 } } «role:log-reader:0.1.0.md» }
+  { { Role read-demanding-description Number.{ 0 1 0 } } «role:read-demanding-description:0.1.0.md» }
+  { { Role read-ordinary-description Number.{ 0 1 0 } } «role:read-ordinary-description:0.1.0.md» }
+  { { Role read-trivial-description Number.{ 0 1 0 } } «role:read-trivial-description:0.1.0.md» }
+  { { Role searcher Number.{ 0 1 0 } } «role:searcher:0.1.0.md» }
+  { { Role tester-description Number.{ 0 1 0 } } «role:tester-description:0.1.0.md» }
+  { { Role worker-description Number.{ 0 1 0 } } «role:worker-description:0.1.0.md» }
+  { { Role write-demanding-description Number.{ 0 1 0 } } «role:write-demanding-description:0.1.0.md» }
+  { { Role write-ordinary-description Number.{ 0 1 0 } } «role:write-ordinary-description:0.1.0.md» }
+  { { Role write-trivial-description Number.{ 0 1 0 } } «role:write-trivial-description:0.1.0.md» }
+  { { Notion delivery Number.{ 0 1 0 } } «notion:delivery:0.1.0.md» }
+  { { Notion faculty Number.{ 0 1 0 } } «notion:faculty:0.1.0.md» }
+  { { Notion extensible-enum Number.{ 0 1 0 } } «notion:extensible-enum:0.1.0.md» }
+  { { Notion heartbeat Number.{ 0 1 0 } } «notion:heartbeat:0.1.0.md» }
+  { { Notion codex-server Number.{ 0 1 0 } } «notion:codex-server:0.1.0.md» }
+  { { Notion message Number.{ 0 1 0 } } «notion:message:0.1.0.md» } ]
