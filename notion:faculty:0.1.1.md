@@ -50,7 +50,7 @@ Configure.Amend.{
   { Design FlowZero }
   Model.Opus }
 ListedWithIds.[
-  { { Design System }
+  { { Design General }
     Awake.d77b52 } ]
 ```
 
@@ -58,7 +58,7 @@ ListedWithIds.[
 flowchart TB
     d["a faculty is defined"] -- "the Flow Nexus forges, once" --> i["its FacultyId"]
     i -- "holds" --> c["its crystals, its open requests, its threads before"]
-    n["its name, { Design System }"] -- "resolves to" --> i
+    n["its name, { Design General }"] -- "resolves to" --> i
     a["Amend: another name, another model"] -- "changes the definition alone; the model from its next fresh thread" --> n
     o["an address in the old form, { Psyche system Fable }"] -- "is read as the faculty it became" --> i
     p["a name the faculty has had"] -- "still reaches it, and is refused Taken to any other" --> i
@@ -73,7 +73,7 @@ What a present address becomes:
 | now | becomes |
 |---|---|
 | `{ Psyche direction Opus }` | `{ Direction System }` |
-| `{ Psyche system Fable }` | `{ Design System }` |
+| `{ Psyche system Fable }` | `{ Design General }` |
 | `{ Psyche ethosOne Fable }` | `{ Design EthosOne }` |
 | `{ Psyche nexusOne Fable }` | `{ Design NexusOne }` |
 | `{ Field criomos Opus }` | `{ Operation CriomOS }` |
