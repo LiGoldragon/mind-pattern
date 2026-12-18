@@ -1,7 +1,7 @@
 ---
 description: A Sanskrit term is used or met: every Sanskrit term we use is defined here, in IAST, with its English.
 dependencies: []
-visibility: skill
+visibility: legacy-harness
 ---
 
 śāstra: a body of systematic knowledge, and a treatise that holds one.

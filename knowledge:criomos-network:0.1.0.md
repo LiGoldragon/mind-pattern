@@ -1,7 +1,7 @@
 ---
 description: A CriomOS host's network is down, slow or flapping, and is debugged.
 dependencies: [knowledge:criomos:0, knowledge:root:0]
-visibility: skill
+visibility: legacy-harness
 ---
 
 The living is never asked to unplug a cable and plug it back in, or to touch any hardware, before every fix in software has been tried.

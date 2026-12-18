@@ -1,7 +1,7 @@
 ---
 description: A book's source and publication.
 dependencies: [vision:presentation:0]
-visibility: skill
+visibility: legacy-harness
 ---
 
 The flow that orders a book gives the publisher, { Psyche book Haiku }, one Task naming the author's source. Speed first: his time is worth more than the usage. The publisher runs the steps below itself, or by one subagent, waits for nothing, and publishes as soon as the page builds and `book-check` passes. Nothing is published that `book-check` has not passed. A bare Markdown file of `~~` or `━━━` rows is not a source.

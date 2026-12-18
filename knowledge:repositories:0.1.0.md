@@ -1,7 +1,7 @@
 ---
 description: A repository is fetched to a machine, tagged at its remote, or removed from a machine.
 dependencies: []
-visibility: skill
+visibility: legacy-harness
 ---
 
 ## A reference checkout under /git
