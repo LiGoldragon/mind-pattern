@@ -156,4 +156,5 @@
   { { Notion nexus-start Number.{ 0 4 0 } } «notion:nexus-start:0.4.0.md» }
   { { Notion nexus-signal-file Number.{ 0 2 0 } } «notion:nexus-signal-file:0.2.0.md» }
   { { Notion nexus-start Number.{ 0 5 0 } } «notion:nexus-start:0.5.0.md» }
-  { { Notion applied-type-digest Number.{ 0 3 0 } } «notion:applied-type-digest:0.3.0.md» } ]
+  { { Notion applied-type-digest Number.{ 0 3 0 } } «notion:applied-type-digest:0.3.0.md» }
+  { { Notion applied-type-digest Number.{ 0 4 0 } } «notion:applied-type-digest:0.4.0.md» } ]
