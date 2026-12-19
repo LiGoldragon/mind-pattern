@@ -1,0 +1,87 @@
+---
+type: notion
+name: nexus-start
+edition: "{ Nexus First Main }"
+version: 0.3.0
+status: proposed
+dependencies: [notion:nexus:2]
+---
+
+### The start of a Nexus
+
+```mermaid
+timeline
+    before the start : configuration, in datom : compiled to a signal archive, the Nexus's Matrix file, in the state of its place
+    at the start : one signal frame, handed to the Nexus, its Bootstrap : its Matrix file, read : no datom read : no argument, nothing from the environment
+```
+
+```ethos
+Types
+[ PlaceName.String
+  Runtime.String
+  State.String
+  Place.{ PlaceName Runtime State }
+  FrameDeadline.Integer
+  RetryDelay.Integer
+  Admission.{ FrameDeadline RetryDelay }
+  Bootstrap.{ Place Admission } ]
+```
+
+```sh
+source-pair '{ { main /example/run/nexus/main /example/state/nexus/main } { 70000 25 } }'
+```
+
+### Configured as it starts
+
+```mermaid
+flowchart LR
+    a["the archive, read at the start"] --> c["the Nexus is configured as it starts"]
+    c --> b["its two sockets are bound at once"]
+    w["a public socket that waits for a Configure on meta"] -. "never: what would give it is ordered after the pair is ready" .-> b
+    v["an input it has no value for"] --> o["answered, by an output of its own"]
+```
+
+### The start, and the translator
+
+```mermaid
+flowchart LR
+    t["the translator, started before the Nexus or after it"] -- "dials the Nexus's meta socket, and says Listening" --> n["the Nexus"]
+    n -- "Acknowledged, then what its start emits, at each Listening" --> t
+    n -. "no emission before Listening, and none sent again after Unsubmitted" .-> t
+    e["an emission made while no translator listens"] --> u["Unsubmitted, at once"]
+```
+
+### While the translator listens
+
+```mermaid
+flowchart LR
+    c["the connection Listening came on"] -- "kept open by the translator" --> r["while it lasts, the translator listens"]
+    c -- "it ends" --> x["no translator listens, until the next Listening"]
+    u["an emission that ends Unsubmitted"] -. "ends nothing: the connection alone tells" .-> r
+    m["an emission"] -- "goes by its own lane, as before" --> t["the translator"]
+    g["Listening and Acknowledged"] -- "declared once, in the nexus library, around each Nexus's own meta input and output" --> o["no meta Signal names them"]
+    o --> a["a Nexus is handed its own meta input alone"]
+    o --> b["the meta CLI cannot write one: the translator alone says Listening"]
+```
+
+### The pair's launcher
+
+```mermaid
+flowchart LR
+    l["the pair's launcher: source-pair"] -- "starts" --> p["the Nexus, and its translator"]
+    l -- "dies" --> e["both are ended with it"]
+    o["a Nexus that outlives its launcher"] -. "never: a second writer of its Matrix file" .-> p
+```
+
+### Ready, to the outside
+
+```mermaid
+flowchart LR
+    r["the pair is ready: its four sockets listen, and Acknowledged is given"] -- "each child tells, in one signal frame, on the channel its Bootstrap came on" --> l["the launcher"]
+    y["what a child tells"] -- "declared in Ethos, beside Bootstrap" --> r
+    l -- "announces it, once" --> h["what started the pair: the host's service manager"]
+    h -- "orders after the pair what depends on it" --> d["a dependent: it dials once, and waits for nothing itself"]
+    n["the Nexus"] -. "announces nothing outside: it reads nothing from the environment, and holds no string" .-> h
+    l -- "keeps the manager's address" --> c["out of both children's environment"]
+    l -- "the manager gave no address, or one that cannot be used" --> g["reported, and the pair starts all the same"]
+```

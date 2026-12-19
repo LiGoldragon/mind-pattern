@@ -49,7 +49,9 @@ flowchart LR
     c -- "it ends" --> x["no translator listens, until the next Listening"]
     u["an emission that ends Unsubmitted"] -. "ends nothing: the connection alone tells" .-> r
     m["an emission"] -- "goes by its own lane, as before" --> t["the translator"]
-    g["Listening and Acknowledged"] -- "an input and its answer, named in each Nexus's meta Signal, as Unobserved is named in every Signal" --> o["what they do: once, in the nexus library"]
+    g["Listening and Acknowledged"] -- "declared once, in the nexus library, around each Nexus's own meta input and output" --> o["no meta Signal names them"]
+    o --> a["a Nexus is handed its own meta input alone"]
+    o --> b["the meta CLI cannot write one: the translator alone says Listening"]
 ```
 
 ### The pair's launcher
