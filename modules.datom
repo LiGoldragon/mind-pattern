@@ -68,4 +68,5 @@
   { { Notion capsule-nexus Number.{ 1 1 0 } } «notion:capsule-nexus:1.1.0.md» }
   { { Notion harness-nexus Number.{ 1 1 0 } } «notion:harness-nexus:1.1.0.md» }
   { { Notion codex-harness-nexus Number.{ 1 0 0 } } «notion:codex-harness-nexus:1.0.0.md» }
-  { { Notion claude-harness-nexus Number.{ 0 1 1 } } «notion:claude-harness-nexus:0.1.1.md» } ]
+  { { Notion claude-harness-nexus Number.{ 0 1 1 } } «notion:claude-harness-nexus:0.1.1.md» }
+  { { Notion capsule-nexus Number.{ 1 2 0 } } «notion:capsule-nexus:1.2.0.md» } ]
