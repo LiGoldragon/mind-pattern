@@ -117,4 +117,5 @@
   { { Notion user-capabilities Number.{ 0 1 0 } } «notion:user-capabilities:0.1.0.md» }
   { { Notion media-center Number.{ 0 1 0 } } «notion:media-center:0.1.0.md» }
   { { Notion claude-harness-nexus Number.{ 0 5 1 } } «notion:claude-harness-nexus:0.5.1.md» }
-  { { Notion claude-nexus Number.{ 0 1 0 } } «notion:claude-nexus:0.1.0.md» } ]
+  { { Notion claude-nexus Number.{ 0 1 0 } } «notion:claude-nexus:0.1.0.md» }
+  { { Notion translated-stream Number.{ 0 1 0 } } «notion:translated-stream:0.1.0.md» } ]
