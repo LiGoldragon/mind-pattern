@@ -122,8 +122,15 @@
   { { Notion capsule-nexus Number.{ 1 8 0 } } «notion:capsule-nexus:1.8.0.md» }
   { { Notion types-and-traits-in-one-map Number.{ 0 1 0 } } «notion:types-and-traits-in-one-map:0.1.0.md» }
   { { Notion user-capabilities Number.{ 0 3 0 } } «notion:user-capabilities:0.3.0.md» }
-  { { Notion media-center Number.{ 0 3 0 } } «notion:media-center:0.3.0.md» }
   { { Notion criomos Number.{ 0 3 0 } } «notion:criomos:0.3.0.md» }
   { { Notion harness-nexus Number.{ 1 7 0 } } «notion:harness-nexus:1.7.0.md» }
   { { Notion nexus Number.{ 1 8 0 } } «notion:nexus:1.8.0.md» }
-  { { Notion codex-harness-nexus Number.{ 1 8 0 } } «notion:codex-harness-nexus:1.8.0.md» } ]
+  { { Notion codex-harness-nexus Number.{ 1 8 0 } } «notion:codex-harness-nexus:1.8.0.md» }
+  { { Notion design-conduct Number.{ 2 8 0 } } «notion:design-conduct:2.8.0.md» }
+  { { Notion context-integration Number.{ 0 3 0 } } «notion:context-integration:0.3.0.md» }
+  { { Notion exchange-thread Number.{ 0 2 0 } } «notion:exchange-thread:0.2.0.md» }
+  { { Notion spiritual-context Number.{ 0 3 0 } } «notion:spiritual-context:0.3.0.md» }
+  { { Notion representation Number.{ 0 17 0 } } «notion:representation:0.17.0.md» }
+  { { Notion message-nexus Number.{ 0 2 0 } } «notion:message-nexus:0.2.0.md» }
+  { { Notion media-center Number.{ 0 6 0 } } «notion:media-center:0.6.0.md» }
+  { { Notion edition Number.{ 0 4 0 } } «notion:edition:0.4.0.md» } ]
