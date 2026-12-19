@@ -141,4 +141,15 @@
   { { Notion nexus Number.{ 1 9 0 } } «notion:nexus:1.9.0.md» }
   { { Notion nexus-reach Number.{ 0 2 0 } } «notion:nexus-reach:0.2.0.md» }
   { { Notion media-center Number.{ 0 7 0 } } «notion:media-center:0.7.0.md» }
-  { { Notion user-capabilities Number.{ 0 4 0 } } «notion:user-capabilities:0.4.0.md» } ]
+  { { Notion user-capabilities Number.{ 0 4 0 } } «notion:user-capabilities:0.4.0.md» }
+  { { Notion nexus Number.{ 2 0 0 } } «notion:nexus:2.0.0.md» }
+  { { Notion nexus-translator Number.{ 0 1 0 } } «notion:nexus-translator:0.1.0.md» }
+  { { Notion nexus-emission Number.{ 0 1 0 } } «notion:nexus-emission:0.1.0.md» }
+  { { Notion nexus-meta Number.{ 0 1 0 } } «notion:nexus-meta:0.1.0.md» }
+  { { Notion nexus-start Number.{ 0 1 0 } } «notion:nexus-start:0.1.0.md» }
+  { { Notion nexus-place Number.{ 0 1 0 } } «notion:nexus-place:0.1.0.md» }
+  { { Notion nexus-peer Number.{ 0 1 0 } } «notion:nexus-peer:0.1.0.md» }
+  { { Notion nexus-signal-file Number.{ 0 1 0 } } «notion:nexus-signal-file:0.1.0.md» }
+  { { Notion nexus-subscription Number.{ 0 1 0 } } «notion:nexus-subscription:0.1.0.md» }
+  { { Notion nexus-bounds Number.{ 0 1 0 } } «notion:nexus-bounds:0.1.0.md» }
+  { { Notion module-size Number.{ 0 1 0 } } «notion:module-size:0.1.0.md» } ]
