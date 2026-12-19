@@ -19,10 +19,14 @@ source-meta 'Configure.Git./example/bin/git'
 ```mermaid
 sequenceDiagram
     participant M as the meta CLI
-    participant N as the Nexus
     participant T as the translator
-    M->>N: Configure.Git, on meta
+    participant N as the Nexus
+    Note over M,N: never the meta CLI to the Nexus directly
+    M->>T: Configure.Git, a datom
+    T->>N: Configure.Git, on meta
     Note over N: in the Matrix
+    N-->>T: Configured.Git
+    T-->>M: Configured.Git, a datom
     N->>T: Resolve, Git inside
     Note over T: nothing kept
 ```

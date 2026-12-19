@@ -46,29 +46,14 @@ flowchart TB
 
 ```mermaid
 flowchart LR
-    c["a CLI, an MCP server"] <-- "datom" --> t["its translator: every word"]
+    c["a CLI, the meta CLI, an MCP server"] <-- "datom" --> t["its translator: every word"]
     t <-- "signal" --> n["a Nexus: no string"]
+    c -. "never directly" .-> n
     t <-- "its calls" --> w["the programs of the world"]
     n <-- "signal, greeted" --> p["a peer: another Nexus of its place"]
     n -- "the state, then each change" --> s["a subscriber"]
-    mc["the meta CLI"] -- "one value, to configure it" --> n
-    n -- "kept in" --> f["its Matrix file, a signal file"]
+    d["its configuration, in datom"] -- "compiled, before the start" --> f["a signal archive, at a deterministic location, or several"]
+    f -- "read by the Nexus, at the start" --> n
     l["its launcher"] -- "starts, and ends" --> n
     l -- "starts, and ends" --> t
 ```
-
-### Each part, in a module of its own
-
-| Part | Module |
-|---|---|
-| its files, as they are written | ethos-signal, ethos-matrix, ethos-emission, ethos-meta-signal |
-| its translator | nexus-translator |
-| an emission: how it ends, its time | nexus-emission |
-| its meta | nexus-meta |
-| its start, and its launcher | nexus-start |
-| its place | nexus-place |
-| a peer: found, greeted | nexus-peer |
-| who may speak to it | nexus-reach |
-| its signal file | nexus-signal-file |
-| a subscription | nexus-subscription |
-| the bounds of serving | nexus-bounds |
