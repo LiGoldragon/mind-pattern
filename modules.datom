@@ -121,4 +121,5 @@
   { { Notion translated-stream Number.{ 0 1 0 } } «notion:translated-stream:0.1.0.md» }
   { { Notion capsule-nexus Number.{ 1 8 0 } } «notion:capsule-nexus:1.8.0.md» }
   { { Notion types-and-traits-in-one-map Number.{ 0 1 0 } } «notion:types-and-traits-in-one-map:0.1.0.md» }
-  { { Notion user-capabilities Number.{ 0 3 0 } } «notion:user-capabilities:0.3.0.md» } ]
+  { { Notion user-capabilities Number.{ 0 3 0 } } «notion:user-capabilities:0.3.0.md» }
+  { { Notion media-center Number.{ 0 3 0 } } «notion:media-center:0.3.0.md» } ]
