@@ -3,7 +3,7 @@ type: notion
 name: nexus
 version: 1.8.0
 status: proposed
-description: The general architecture of a Nexus. Changed from 1.7.0 in three places, each on a question from the building of it. The name in a Place is written PlaceName, as the code declares it. A Nexus emits nothing before its translator's Listening, and sends nothing again after Unsubmitted. The pair's launcher ends its children when it dies. How a type is digested is Ethos's.
+description: The general architecture of a Nexus.
 ---
 
 ### Three dialects of Ethos
@@ -171,8 +171,8 @@ flowchart LR
 
 ```mermaid
 timeline
-    before the start : configuration, in datom : compiled to configuration.signal, in the state of the Nexus's place
-    at the start : one signal frame, handed to the Nexus, its Bootstrap : configuration.signal, read : no datom read : no argument, nothing from the environment
+    before the start : configuration, in datom : compiled to the Nexus's Matrix file, in the state of its place
+    at the start : one signal frame, handed to the Nexus, its Bootstrap : its Matrix file, read : no datom read : no argument, nothing from the environment
 ```
 
 ```ethos
@@ -188,16 +188,29 @@ Types
 ```
 
 ```sh
-source-pair '{ { source /example/run/source /example/state/source } { 70000 25 } }'
+source-pair '{ { main /example/run/nexus/main /example/state/nexus/main } { 70000 25 } }'
 ```
 
-### One name, for every Nexus
+### A place, shared
+
+```mermaid
+flowchart TB
+    p["a place, named once for every Nexus at it: main, next"] --> r["its runtime directory"]
+    p --> s["its state directory"]
+    r -- "each Nexus's four sockets, named after it" --> k["source.sock, source-meta.sock, source-translator.sock, source-meta-translator.sock"]
+    s -- "each Nexus's one signal file, its Matrix, named after it" --> f["source-matrix.signal"]
+    w["what follows the Nexus's name"] -- "written once, in the nexus library, the same for every Nexus" --> k
+    w --> f
+    n["a directory of one Nexus's own"] -. "none: each makes and removes only its own, inside" .-> p
+```
+
+### A peer, found
 
 ```mermaid
 flowchart LR
-    p["the place, already the Nexus's own: /example/state/source"] --> f["configuration.signal, in it"]
-    w["that name"] -- "written once, in the serving library" --> f
-    x["the Nexus's name, in the file's name"] -. "said twice, so gone" .-> f
+    b["the Place a Nexus was started with"] -- "its runtime, then the peer's name" --> a["/example/run/nexus/main/capsule.sock"]
+    c["the peer's name"] -- "written once, in the peer's own contract, and brought in" --> a
+    m["a path to a peer: on meta, in a contract, in the Bootstrap"] -. "none" .-> a
 ```
 
 ### The start, and the translator
@@ -277,7 +290,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    p["one piece, in signal, beside the frame"] -- "writes the digest, then the value: reads the digest, then the value" --> f["a signal file: a Matrix, configuration.signal"]
+    p["one piece, in signal, beside the frame"] -- "writes the digest, then the value: reads the digest, then the value" --> f["a signal file: a Nexus's Matrix file"]
     f -- "begins with" --> g["the digest of the type it holds, as a connection begins with its greeting"]
     g -- "the Nexus's own" --> r["read"]
     g -- "any other" --> x["refused, as a peer is: the Nexus does not start"]

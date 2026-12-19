@@ -3,8 +3,7 @@ type: notion
 name: harness-nexus
 version: 1.7.0
 status: proposed
-dependencies: [notion:nexus:1.7, notion:translator:0, notion:capsule-nexus:1.7]
-description: Changed from 1.6.0 on the design questions freed as dio4. No type changes.
+dependencies: [notion:nexus:1.8, notion:translator:0, notion:capsule-nexus:1.7]
 ---
 
 ### Around them
@@ -61,15 +60,6 @@ stateDiagram-v2
 | `Subscribe` | tells the same, then every change | | |
 | `Send`, `Interrupt` | put a message into a session | the Capsule's `Prompt` and `Press` | inputs of its own |
 | `Meter`, `Redeem` | tell the subscription's quota, use one of its resets | | inputs of its own |
-
-### The start, and the translator
-
-```mermaid
-flowchart LR
-    t["the translator, started before the Nexus or after it"] -- "Listening" --> n["the Nexus"]
-    n -- "Acknowledged, then what its start emits: each socket asked, each Follow" --> t
-    n -. "no emission before Listening, and none sent again after Unsubmitted" .-> t
-```
 
 ### HarnessReset, Stop and Resume
 
