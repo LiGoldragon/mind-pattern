@@ -20,14 +20,6 @@ NodeCapability.[
   MediaCenter ]
 ```
 
-### A node in the cluster data, its names an example
-
-```datom
-{ builder
-  OnPremise
-  [ RemoteBuilder MediaCenter.Auxiliary ] }
-```
-
 ### A full-screen media center, and nothing else
 
 ```mermaid
