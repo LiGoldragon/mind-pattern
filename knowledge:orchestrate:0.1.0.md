@@ -1,7 +1,7 @@
 ---
 description: An ordinary Orchestrate Lock request must be constructed, submitted, or interpreted.
 dependencies: []
-visibility: skill
+visibility: legacy-harness
 ---
 
 Use `orchestrate` for ordinary requests. The installed wrapper supplies `ORCHESTRATE_SOCKET`; a direct client binary requires it.
