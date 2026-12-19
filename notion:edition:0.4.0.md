@@ -16,6 +16,7 @@ Types
 
 ```datom sketch
 { Ethos First Main }
+{ Nexus First Main }
 ```
 
 ### A version, in two parts
@@ -26,19 +27,12 @@ flowchart LR
     v -- "its own version" --> n["0.3.2"]
 ```
 
-### Each edition, its modules
+### No edition
 
 ```mermaid
-flowchart TB
-    subgraph a["{ Ethos First Main }"]
-        am["its modules"]
-    end
-    subgraph b["{ Ethos Second Main }"]
-        bm["its modules"]
-    end
-    subgraph c["{ Ethos Second Trial }"]
-        cm["its modules"]
-    end
+flowchart LR
+    p["what came before a project's first edition"] -- "takes" --> n["no edition"]
+    m["a module with no edition"] -- "is of" --> o["the old version"]
 ```
 
 ### A thread
