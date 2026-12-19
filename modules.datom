@@ -161,4 +161,5 @@
   { { Notion nix-rust-builds Number.{ 0 2 0 } } «notion:nix-rust-builds:0.2.0.md» }
   { { Notion nexus-start Number.{ 0 6 0 } } «notion:nexus-start:0.6.0.md» }
   { { Notion nexus-signal-file Number.{ 0 3 0 } } «notion:nexus-signal-file:0.3.0.md» }
-  { { Notion nexus-start Number.{ 0 7 0 } } «notion:nexus-start:0.7.0.md» } ]
+  { { Notion nexus-start Number.{ 0 7 0 } } «notion:nexus-start:0.7.0.md» }
+  { { Notion nexus-bounds Number.{ 0 2 0 } } «notion:nexus-bounds:0.2.0.md» } ]
