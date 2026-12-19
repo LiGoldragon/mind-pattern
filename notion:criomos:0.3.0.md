@@ -4,7 +4,6 @@ name: criomos
 version: 0.3.0
 status: proposed
 dependencies: [vision:nix-builds:0]
-description: CriomOS, its hosts, fixes, hardware, services, Nix code or desktop.
 ---
 
 ### CriomOS

@@ -59,7 +59,7 @@ flowchart TB
     b -- "told to stop: at shutdown, or when its declaration is gone" --> u["unmounted at once, lazily where in use"]
 ```
 
-What Nix receives, tentative:
+What Nix receives:
 
 ```json
 {

@@ -4,7 +4,6 @@ name: capsule-nexus
 version: 1.8.0
 status: proposed
 dependencies: [notion:nexus:1, notion:translator:0]
-description: The Capsule Nexus, changed from 1.7.0 on his word of 19 December. Start takes a command line call, a typed Command, for what runs in its pane, and the variables of its environment. So the Capsule's translator writes no harness's command line, and Launch, the Latests it kept and Unlaunchable leave it. Message and ThreadName are declared by other modules' contracts, and how an emission wraps a signal is translator's.
 ---
 
 ### Around it

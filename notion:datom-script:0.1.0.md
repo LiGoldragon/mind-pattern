@@ -3,7 +3,6 @@ type: notion
 name: datom-script
 version: 0.1.0
 status: proposed
-description: A tool that takes one datom, answers one, and keeps nothing running.
 ---
 
 ### A datom script
