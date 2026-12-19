@@ -74,4 +74,5 @@
   { { Notion ethos-trailing-sections Number.{ 0 1 0 } } «notion:ethos-trailing-sections:0.1.0.md» }
   { { Notion design-handover Number.{ 0 7 0 } } «notion:design-handover:0.7.0.md» }
   { { Notion loom Number.{ 0 2 0 } } «notion:loom:0.2.0.md» }
-  { { Notion message-nexus Number.{ 0 1 0 } } «notion:message-nexus:0.1.0.md» } ]
+  { { Notion message-nexus Number.{ 0 1 0 } } «notion:message-nexus:0.1.0.md» }
+  { { Notion capsule-nexus Number.{ 1 3 0 } } «notion:capsule-nexus:1.3.0.md» } ]
