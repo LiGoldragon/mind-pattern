@@ -41,11 +41,11 @@ Build-base hands a crate `default` exactly where its features table declares it 
 ```nix
 outputs = { self, base }: base.lib.workspaceOutputs {
   cargoNix = ./Cargo.nix;
-  extraChecks = { pkgs, workspace, ... }: { fmt = …; doc = …; };   # names apart from members, cargo-nix and default
+  extraChecks = { pkgs, workspace, ... }: { fmt = …; doc = …; };   # names apart from members, cargo-nix, default-package-closure and default
 };
 ```
 
-A member whose Cargo.toml declares `test-only = true` under `[package.metadata.build-base]` stays in its member check but is omitted from `packages.default`; `extraChecks` can document all library members, including test-only ones, from `libraryMembers`.
+A member whose Cargo.toml declares `test-only = true` under `[package.metadata.build-base]` stays in its member check but is omitted from `packages.default`, which `checks.default-package-closure` proves; `extraChecks` can document all library members, including test-only ones, from `libraryMembers`.
 
 ```nix
 # a second, separate Cargo.nix joins checks.default the same way
