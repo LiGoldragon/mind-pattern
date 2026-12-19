@@ -84,4 +84,5 @@
   { { Notion nexus Number.{ 1 3 0 } } «notion:nexus:1.3.0.md» }
   { { Notion nexus Number.{ 1 4 0 } } «notion:nexus:1.4.0.md» }
   { { Notion ethos-digest Number.{ 0 1 0 } } «notion:ethos-digest:0.1.0.md» }
-  { { Notion nexus-reach Number.{ 0 1 0 } } «notion:nexus-reach:0.1.0.md» } ]
+  { { Notion nexus-reach Number.{ 0 1 0 } } «notion:nexus-reach:0.1.0.md» }
+  { { Notion capsule-nexus Number.{ 1 5 0 } } «notion:capsule-nexus:1.5.0.md» } ]
