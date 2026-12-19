@@ -134,4 +134,6 @@
   { { Notion message-nexus Number.{ 0 2 0 } } «notion:message-nexus:0.2.0.md» }
   { { Notion media-center Number.{ 0 6 0 } } «notion:media-center:0.6.0.md» }
   { { Notion edition Number.{ 0 4 0 } } «notion:edition:0.4.0.md» }
-  { { Notion applied-type-digest Number.{ 0 2 0 } } «notion:applied-type-digest:0.2.0.md» } ]
+  { { Notion applied-type-digest Number.{ 0 2 0 } } «notion:applied-type-digest:0.2.0.md» }
+  { { Notion harness-architecture Number.{ 0 1 0 } } «notion:harness-architecture:0.1.0.md» }
+  { { Notion usage-balance Number.{ 0 1 0 } } «notion:usage-balance:0.1.0.md» } ]
