@@ -151,7 +151,6 @@
   { { Notion nexus-bounds Number.{ 0 1 0 } } «notion:nexus-bounds:0.1.0.md» }
   { { Notion module-size Number.{ 0 1 0 } } «notion:module-size:0.1.0.md» }
   { { Notion nexus-start Number.{ 0 2 0 } } «notion:nexus-start:0.2.0.md» }
-  { { Index nexus-parts Number.{ 0 1 0 } } «index:nexus-parts:0.1.0.md» }
   { { Notion media-center-display Number.{ 0 1 0 } } «notion:media-center-display:0.1.0.md» }
   { { Notion media-center-display Number.{ 0 3 0 } } «notion:media-center-display:0.3.0.md» }
   { { Notion media-center Number.{ 0 9 0 } } «notion:media-center:0.9.0.md» } ]
