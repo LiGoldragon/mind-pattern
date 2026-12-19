@@ -1,7 +1,7 @@
 ---
 type: notion
 name: media-center
-version: 0.8.0
+version: 0.9.0
 status: proposed
 dependencies: [notion:media-center-display:0]
 ---
@@ -9,13 +9,9 @@ dependencies: [notion:media-center-display:0]
 ### A variant of NodeCapability
 
 ```ethos
-Types
-[ MediaCenterStart.[
-    Resident
-    Auxiliary ]
-  MediaCenter.{
-    MediaCenterStart
-    MediaCenterDisplay } ]
+MediaCenter.[
+  Resident
+  Auxiliary ]
 ```
 
 ```ethos
@@ -39,7 +35,7 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    c{"its MediaCenterStart, in the cluster data"} -- "Resident: its main function" --> r["started at boot, and on the screen from then on"]
+    c{"its function on the node, configured in the cluster data"} -- "Resident: its main function" --> r["started at boot, and on the screen from then on"]
     c -- "Auxiliary: beside what the node does" --> a["not started at boot: started by hand, and stopped by hand"]
     a -- "while it runs" --> o["it exposes the media center alone, as a Resident one does"]
 ```
@@ -48,7 +44,7 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    s["the media center's user"] -- "its one session: the compositor its MediaCenterDisplay asks for" --> k["Kodi, full screen"]
+    s["the media center's user"] -- "its one session: a kiosk compositor, cage" --> k["Kodi, full screen"]
 ```
 
 ### What Nix declares
