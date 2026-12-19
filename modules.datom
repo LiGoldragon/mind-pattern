@@ -119,4 +119,5 @@
   { { Notion claude-harness-nexus Number.{ 0 5 1 } } «notion:claude-harness-nexus:0.5.1.md» }
   { { Notion claude-nexus Number.{ 0 1 0 } } «notion:claude-nexus:0.1.0.md» }
   { { Notion translated-stream Number.{ 0 1 0 } } «notion:translated-stream:0.1.0.md» }
-  { { Notion capsule-nexus Number.{ 1 8 0 } } «notion:capsule-nexus:1.8.0.md» } ]
+  { { Notion capsule-nexus Number.{ 1 8 0 } } «notion:capsule-nexus:1.8.0.md» }
+  { { Notion types-and-traits-in-one-map Number.{ 0 1 0 } } «notion:types-and-traits-in-one-map:0.1.0.md» } ]
