@@ -93,4 +93,6 @@
   { { Notion nexus Number.{ 1 5 0 } } «notion:nexus:1.5.0.md» }
   { { Notion harness-nexus Number.{ 1 3 0 } } «notion:harness-nexus:1.3.0.md» }
   { { Notion codex-harness-nexus Number.{ 1 4 0 } } «notion:codex-harness-nexus:1.4.0.md» }
-  { { Notion claude-harness-nexus Number.{ 0 4 0 } } «notion:claude-harness-nexus:0.4.0.md» } ]
+  { { Notion claude-harness-nexus Number.{ 0 4 0 } } «notion:claude-harness-nexus:0.4.0.md» }
+  { { Notion codex-harness-nexus Number.{ 1 5 0 } } «notion:codex-harness-nexus:1.5.0.md» }
+  { { Notion claude-harness-nexus Number.{ 0 5 0 } } «notion:claude-harness-nexus:0.5.0.md» } ]
