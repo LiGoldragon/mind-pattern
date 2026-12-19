@@ -1,0 +1,62 @@
+---
+type: notion
+name: nexus-start
+edition: "{ Nexus First Main }"
+version: 0.2.0
+status: proposed
+dependencies: [notion:nexus:2]
+---
+
+### The start of a Nexus
+
+```mermaid
+timeline
+    before the start : configuration, in datom : compiled to the Nexus's Matrix file, in the state of its place
+    at the start : one signal frame, handed to the Nexus, its Bootstrap : its Matrix file, read : no datom read : no argument, nothing from the environment
+```
+
+```ethos
+Types
+[ PlaceName.String
+  Runtime.String
+  State.String
+  Place.{ PlaceName Runtime State }
+  FrameDeadline.Integer
+  RetryDelay.Integer
+  Admission.{ FrameDeadline RetryDelay }
+  Bootstrap.{ Place Admission } ]
+```
+
+```sh
+source-pair '{ { main /example/run/nexus/main /example/state/nexus/main } { 70000 25 } }'
+```
+
+### The start, and the translator
+
+```mermaid
+flowchart LR
+    t["the translator, started before the Nexus or after it"] -- "dials the Nexus's meta socket, and says Listening" --> n["the Nexus"]
+    n -- "Acknowledged, then what its start emits, at each Listening" --> t
+    n -. "no emission before Listening, and none sent again after Unsubmitted" .-> t
+    e["an emission made while no translator listens"] --> u["Unsubmitted, at once"]
+```
+
+### While the translator listens
+
+```mermaid
+flowchart LR
+    c["the connection Listening came on"] -- "kept open by the translator" --> r["while it lasts, the translator listens"]
+    c -- "it ends" --> x["no translator listens, until the next Listening"]
+    u["an emission that ends Unsubmitted"] -. "ends nothing: the connection alone tells" .-> r
+    m["an emission"] -- "goes by its own lane, as before" --> t["the translator"]
+    g["Listening and Acknowledged"] -- "declared once, in the nexus library" --> o["in no Nexus's meta contract: no meta greeting moves"]
+```
+
+### The pair's launcher
+
+```mermaid
+flowchart LR
+    l["the pair's launcher: source-pair"] -- "starts" --> p["the Nexus, and its translator"]
+    l -- "dies" --> e["both are ended with it"]
+    o["a Nexus that outlives its launcher"] -. "never: a second writer of its Matrix file" .-> p
+```
