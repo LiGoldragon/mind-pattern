@@ -60,3 +60,13 @@ flowchart LR
     l -- "dies" --> e["both are ended with it"]
     o["a Nexus that outlives its launcher"] -. "never: a second writer of its Matrix file" .-> p
 ```
+
+### Ready, to the outside
+
+```mermaid
+flowchart LR
+    r["the pair is ready: its four sockets listen, and Acknowledged is given"] -- "each child tells" --> l["the launcher"]
+    l -- "announces it, once" --> h["what started the pair: the host's service manager"]
+    n["the Nexus"] -. "announces nothing outside: it reads nothing from the environment, and holds no string" .-> h
+    l -- "keeps the manager's address" --> c["out of both children's environment"]
+```
