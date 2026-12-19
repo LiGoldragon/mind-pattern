@@ -3,7 +3,6 @@ type: notion
 name: codex-harness-nexus
 version: 1.0.0
 status: integrated
-topic: harness
 dependencies: [notion:harness-nexus:1, vision:nexus:1, notion:translator:0, notion:capsule-nexus:1]
 description: The Codex Harness Nexus, drawn again whole in place of 0.1.0, which read Codex through its hook. Codex's method names are as our tools and logs use them, not checked against Codex's own protocol. Message is declared by another module's contract; Label, Model, ModelId, Latest and Directory by the Capsule's.
 ---

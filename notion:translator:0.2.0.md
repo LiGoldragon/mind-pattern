@@ -3,7 +3,6 @@ type: notion
 name: translator
 version: 0.2.0
 status: integrated
-topic: nexus
 dependencies: [vision:nexus:1]
 description: The Capsule Nexus is cut here to two of its calls, as the example; the Capsule whole, and the contract that declares Message, are other modules'.
 ---

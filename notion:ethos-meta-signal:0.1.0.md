@@ -1,10 +1,8 @@
 ---
 type: notion
 name: ethos-meta-signal
-edition: "{ Ethos First Main }"
 version: 0.1.0
 status: integrated
-topic: ethos
 dependencies: [notion:ethos-signal:0]
 description: The meta signal file of a Nexus, in the syntax that runs now.
 ---

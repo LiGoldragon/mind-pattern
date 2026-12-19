@@ -1,10 +1,8 @@
 ---
 type: notion
 name: ethos-emission
-edition: "{ Ethos First Main }"
 version: 0.1.0
 status: integrated
-topic: ethos
 dependencies: [notion:ethos-signal:0]
 description: The emission file of a Nexus, in the syntax that runs now, and how an emission wraps signal.
 ---

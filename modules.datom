@@ -69,4 +69,8 @@
   { { Notion harness-nexus Number.{ 1 1 0 } } «notion:harness-nexus:1.1.0.md» }
   { { Notion codex-harness-nexus Number.{ 1 0 0 } } «notion:codex-harness-nexus:1.0.0.md» }
   { { Notion claude-harness-nexus Number.{ 0 1 1 } } «notion:claude-harness-nexus:0.1.1.md» }
-  { { Notion capsule-nexus Number.{ 1 2 0 } } «notion:capsule-nexus:1.2.0.md» } ]
+  { { Notion capsule-nexus Number.{ 1 2 0 } } «notion:capsule-nexus:1.2.0.md» }
+  { { Notion ethos-emission Number.{ 0 2 0 } } «notion:ethos-emission:0.2.0.md» }
+  { { Notion ethos-trailing-sections Number.{ 0 1 0 } } «notion:ethos-trailing-sections:0.1.0.md» }
+  { { Notion design-handover Number.{ 0 7 0 } } «notion:design-handover:0.7.0.md» }
+  { { Notion loom Number.{ 0 2 0 } } «notion:loom:0.2.0.md» } ]

@@ -3,7 +3,6 @@ type: notion
 name: harness-nexus
 version: 1.1.0
 status: integrated
-topic: harness
 dependencies: [vision:nexus:1, notion:translator:0, notion:capsule-nexus:1.1]
 description: The Harness Nexuses, drawn again whole from his words of 21 November to 18 December 2026, in place of 0.1.1. The four Ethos files of each are in vision claude-harness-nexus and vision codex-harness-nexus.
 ---

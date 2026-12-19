@@ -1,10 +1,8 @@
 ---
 type: notion
 name: ethos-signal
-edition: "{ Ethos First Main }"
 version: 0.1.0
 status: integrated
-topic: ethos
 dependencies: [vision:ethos-syntax:0, vision:ethos-imports:0]
 description: The signal file of a Nexus, in the syntax that runs now.
 ---

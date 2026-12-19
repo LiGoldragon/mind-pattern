@@ -3,7 +3,6 @@ type: notion
 name: claude-harness-nexus
 version: 0.1.1
 status: integrated
-topic: harness
 dependencies: [notion:harness-nexus:1.1, vision:nexus:1, notion:translator:0, notion:capsule-nexus:1.1]
 description: Pane, Session, Label, Model and Directory are declared by the Capsule's contract, and Launch by the harness library.
 ---

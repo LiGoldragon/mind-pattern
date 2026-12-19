@@ -3,7 +3,6 @@ type: notion
 name: capsule-nexus
 version: 1.2.0
 status: integrated
-topic: capsule
 dependencies: [vision:nexus:1, notion:translator:0]
 description: The Capsule Nexus, made simpler than 1.1.0 under his word of 18 December 2026 to simplify what is unreliable. Herdr holds every pane, so the Matrix keeps none and a listing survives a new start; a Start that fails leaves no pane behind. Message and Launch are declared by other modules' contracts, and how an emission wraps a signal is vision translator's.
 ---

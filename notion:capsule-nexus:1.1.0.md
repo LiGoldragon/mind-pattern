@@ -3,7 +3,6 @@ type: notion
 name: capsule-nexus
 version: 1.1.0
 status: integrated
-topic: capsule
 dependencies: [vision:nexus:1, notion:translator:0]
 description: The Capsule Nexus, drawn again whole from his words of 18 December 2026, in place of 0.1.1. Message and Launch are declared by other modules' contracts, and how an emission wraps a signal is vision translator's.
 ---
