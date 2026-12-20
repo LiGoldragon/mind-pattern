@@ -175,8 +175,8 @@
   { { Notion representation Number.{ 0 18 0 } } «notion:representation:0.18.0.md» }
   { { Notion curriculum-simplicity Number.{ 0 1 0 } } «notion:curriculum-simplicity:0.1.0.md» }
   { { Notion nexus-simplicity Number.{ 0 1 0 } } «notion:nexus-simplicity:0.1.0.md» }
-  { { Rationale nexus-simplicity-rationale Number.{ 0 1 0 } } «rationale:nexus-simplicity-rationale:0.1.0.md» }
   { { Notion positive-teaching Number.{ 0 1 0 } } «notion:positive-teaching:0.1.0.md» }
   { { Notion versioning Number.{ 0 2 0 } } «notion:versioning:0.2.0.md» }
   { { Notion ontology-naming Number.{ 0 1 0 } } «notion:ontology-naming:0.1.0.md» }
-  { { Notion criomos Number.{ 0 4 0 } } «notion:criomos:0.4.0.md» } ]
+  { { Notion criomos Number.{ 0 4 0 } } «notion:criomos:0.4.0.md» }
+  { { Notion context-integration Number.{ 0 4 0 } } «notion:context-integration:0.4.0.md» } ]
