@@ -167,7 +167,7 @@
   { { Notion nexus-signal-file Number.{ 0 4 0 } } «notion:nexus-signal-file:0.4.0.md» }
   { { Notion usage-balance Number.{ 0 2 0 } } «notion:usage-balance:0.2.0.md» }
   { { Notion energy-management Number.{ 0 2 0 } } «notion:energy-management:0.2.0.md» }
-  { { Notion ethos-succession Number.{ 0 2 1 } } «notion:ethos-succession:0.2.1.md» }
+  { { Notion ethos-succession Number.{ 0 2 1 } } «notion/ethos-succession/0.2.1.md» }
   { { Notion program-in-ethos Number.{ 0 1 0 } } «notion:program-in-ethos:0.1.0.md» }
   { { Notion design-conduct Number.{ 2 9 0 } } «notion:design-conduct:2.9.0.md» }
   { { Notion context-training Number.{ 0 1 0 } } «notion:context-training:0.1.0.md» }
@@ -180,5 +180,4 @@
   { { Notion ontology-naming Number.{ 0 1 0 } } «notion:ontology-naming:0.1.0.md» }
   { { Notion criomos Number.{ 0 4 0 } } «notion:criomos:0.4.0.md» }
   { { Notion context-integration Number.{ 0 4 0 } } «notion:context-integration:0.4.0.md» }
-  { { Notion context-discernment Number.{ 0 2 0 } } «notion:context-discernment:0.2.0.md» }
-  { { Notion representation Number.{ 0 19 0 } } «notion:representation:0.19.0.md» } ]
+  { { Notion context-discernment Number.{ 0 2 0 } } «notion/context-discernment/0.2.0.md» } ]
