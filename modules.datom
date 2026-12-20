@@ -168,4 +168,14 @@
   { { Notion usage-balance Number.{ 0 2 0 } } «notion:usage-balance:0.2.0.md» }
   { { Notion energy-management Number.{ 0 2 0 } } «notion:energy-management:0.2.0.md» }
   { { Notion ethos-succession Number.{ 0 2 0 } } «notion:ethos-succession:0.2.0.md» }
-  { { Notion program-in-ethos Number.{ 0 1 0 } } «notion:program-in-ethos:0.1.0.md» } ]
+  { { Notion program-in-ethos Number.{ 0 1 0 } } «notion:program-in-ethos:0.1.0.md» }
+  { { Notion design-conduct Number.{ 2 9 0 } } «notion:design-conduct:2.9.0.md» }
+  { { Notion context-training Number.{ 0 1 0 } } «notion:context-training:0.1.0.md» }
+  { { Notion context-discernment Number.{ 0 1 0 } } «notion:context-discernment:0.1.0.md» }
+  { { Notion representation Number.{ 0 18 0 } } «notion:representation:0.18.0.md» }
+  { { Notion curriculum-simplicity Number.{ 0 1 0 } } «notion:curriculum-simplicity:0.1.0.md» }
+  { { Notion nexus-simplicity Number.{ 0 1 0 } } «notion:nexus-simplicity:0.1.0.md» }
+  { { Rationale nexus-simplicity-rationale Number.{ 0 1 0 } } «rationale:nexus-simplicity-rationale:0.1.0.md» }
+  { { Notion positive-teaching Number.{ 0 1 0 } } «notion:positive-teaching:0.1.0.md» }
+  { { Notion versioning Number.{ 0 2 0 } } «notion:versioning:0.2.0.md» }
+  { { Notion ontology-naming Number.{ 0 1 0 } } «notion:ontology-naming:0.1.0.md» } ]
