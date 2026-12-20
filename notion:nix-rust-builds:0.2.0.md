@@ -45,7 +45,7 @@ outputs = { self, base }: base.lib.workspaceOutputs {
 };
 ```
 
-A member whose Cargo.toml declares `test-only = true` under `[package.metadata.build-base]` stays in its member check but is omitted from `packages.default`, which `checks.default-package-closure` proves; `extraChecks` can document all library members, including test-only ones, from `libraryMembers`.
+A member whose Cargo.toml declares `test-only = true` under `[package.metadata.build-base]` stays in its member check but is omitted from `packages.default`. `packages.default` is never refused for it: a test-only member reached from its closure, found at evaluation or in the store, fails `checks.default-package-closure`, which names each leak by its root; `extraChecks` can document all library members, including test-only ones, from `libraryMembers`.
 
 ```nix
 # a second, separate Cargo.nix joins checks.default the same way
