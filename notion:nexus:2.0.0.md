@@ -42,18 +42,38 @@ flowchart TB
     r -- "no outcome" --> n
 ```
 
-### Around a Nexus
+### The axis
 
 ```mermaid
 flowchart LR
-    c["a CLI, the meta CLI, an MCP server"] <-- "datom" --> t["its translator: every word"]
-    t <-- "signal" --> n["a Nexus: no string"]
-    c -. "never directly" .-> n
-    t <-- "its calls" --> w["the programs of the world"]
-    n <-- "signal, greeted" --> p["a peer: another Nexus of its place"]
+    w["the world"] <-- "datom, calls" --> t["its translator: all the string logic"]
+    t <-- "signal" --> n["a Nexus: no string logic"]
+    n <-- "signal" --> p["a peer"]
+```
+
+### The world's side
+
+```mermaid
+flowchart LR
+    c["a CLI, the meta CLI, an MCP server"] <-- "datom" --> t["its translator"]
+    w["the programs of the world"] <-- "its calls" --> t
+    c -. "never directly" .-> n["a Nexus"]
+```
+
+### The signal side
+
+```mermaid
+flowchart LR
+    n["a Nexus"] <-- "signal, greeted" --> p["a peer: another Nexus of its place"]
     n -- "the state, then each change" --> s["a subscriber"]
+```
+
+### The start
+
+```mermaid
+flowchart LR
     d["its configuration, in datom"] -- "compiled, before the start" --> f["a signal archive, at a deterministic location, or several"]
-    f -- "read by the Nexus, at the start" --> n
+    f -- "read, at the start" --> n["a Nexus"]
     l["its launcher"] -- "starts, and ends" --> n
-    l -- "starts, and ends" --> t
+    l -- "starts, and ends" --> t["its translator"]
 ```

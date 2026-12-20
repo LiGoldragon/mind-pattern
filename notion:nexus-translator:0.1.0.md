@@ -7,7 +7,7 @@ status: proposed
 dependencies: [notion:nexus:2]
 ---
 
-### Every word, in the translator
+### All the string logic, in the translator
 
 ```sh
 source 'Track.{ https://example.org/ethos.git main }'
@@ -21,7 +21,7 @@ sequenceDiagram
     participant N as the Nexus
     participant G as git
     Note over T: a program, beside the Nexus
-    Note over N: no string
+    Note over N: no string logic
     C->>T: Track, a datom
     T->>N: Track, an input
     N->>T: Resolve, an emission
