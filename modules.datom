@@ -166,4 +166,6 @@
   { { Notion applied-type-digest Number.{ 0 5 0 } } «notion:applied-type-digest:0.5.0.md» }
   { { Notion nexus-signal-file Number.{ 0 4 0 } } «notion:nexus-signal-file:0.4.0.md» }
   { { Notion usage-balance Number.{ 0 2 0 } } «notion:usage-balance:0.2.0.md» }
-  { { Notion energy-management Number.{ 0 2 0 } } «notion:energy-management:0.2.0.md» } ]
+  { { Notion energy-management Number.{ 0 2 0 } } «notion:energy-management:0.2.0.md» }
+  { { Notion ethos-succession Number.{ 0 2 0 } } «notion:ethos-succession:0.2.0.md» }
+  { { Notion program-in-ethos Number.{ 0 1 0 } } «notion:program-in-ethos:0.1.0.md» } ]
