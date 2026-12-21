@@ -137,7 +137,6 @@
   { { Notion capsule-nexus Number.{ 1 9 0 } } «notion/capsule-nexus/1.9.0.md» }
   { { Notion nexus Number.{ 1 9 0 } } «notion/nexus/1.9.0.md» }
   { { Notion nexus-reach Number.{ 0 2 0 } } «notion/nexus-reach/0.2.0.md» }
-  { { Notion user-capabilities Number.{ 0 4 0 } } «notion/user-capabilities/0.4.0.md» }
   { { Notion nexus Number.{ 2 0 0 } } «notion/nexus/2.0.0.md» }
   { { Notion nexus-translator Number.{ 0 1 0 } } «notion/nexus-translator/0.1.0.md» }
   { { Notion nexus-emission Number.{ 0 1 0 } } «notion/nexus-emission/0.1.0.md» }
