@@ -171,6 +171,7 @@
   { { Notion ontology-naming Number.{ 0 1 0 } } «notion/ontology-naming/0.1.0.md» }
   { { Notion criomos Number.{ 0 4 0 } } «notion/criomos/0.4.0.md» }
   { { Notion context-integration Number.{ 0 5 0 } } «notion/context-integration/0.5.0.md» }
+  { { Notion context-discernment Number.{ 0 2 0 } } «notion/context-discernment/0.2.0.md» }
   { { Notion context-discernment Number.{ 1 0 0 } } «notion/context-discernment/1.0.0.md» }
   { { Notion direction-conduct Number.{ 1 3 0 } } «notion/direction-conduct/1.3.0.md» }
   { { Notion assistance-use Number.{ 0 2 0 } } «notion/assistance-use/0.2.0.md» }
