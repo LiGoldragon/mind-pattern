@@ -124,7 +124,6 @@
   { { Notion nexus Number.{ 1 8 0 } } «notion/nexus/1.8.0.md» }
   { { Notion codex-harness-nexus Number.{ 1 8 0 } } «notion/codex-harness-nexus/1.8.0.md» }
   { { Notion design-conduct Number.{ 2 8 0 } } «notion/design-conduct/2.8.0.md» }
-  { { Notion context-integration Number.{ 0 3 0 } } «notion/context-integration/0.3.0.md» }
   { { Notion exchange-thread Number.{ 0 2 0 } } «notion/exchange-thread/0.2.0.md» }
   { { Notion spiritual-context Number.{ 0 3 0 } } «notion/spiritual-context/0.3.0.md» }
   { { Notion message-nexus Number.{ 0 2 0 } } «notion/message-nexus/0.2.0.md» }
@@ -172,11 +171,11 @@
   { { Notion versioning Number.{ 0 2 0 } } «notion/versioning/0.2.0.md» }
   { { Notion ontology-naming Number.{ 0 1 0 } } «notion/ontology-naming/0.1.0.md» }
   { { Notion criomos Number.{ 0 4 0 } } «notion/criomos/0.4.0.md» }
-  { { Notion context-integration Number.{ 0 4 0 } } «notion/context-integration/0.4.0.md» }
+  { { Notion context-integration Number.{ 0 5 0 } } «notion/context-integration/0.5.0.md» }
   { { Notion context-discernment Number.{ 0 2 0 } } «notion/context-discernment/0.2.0.md» }
   { { Notion direction-conduct Number.{ 1 3 0 } } «notion/direction-conduct/1.3.0.md» }
   { { Notion assistance-use Number.{ 0 2 0 } } «notion/assistance-use/0.2.0.md» }
   { { Notion subagents Number.{ 0 1 0 } } «notion/subagents/0.1.0.md» }
   { { Notion assistance-conduct Number.{ 0 1 0 } } «notion/assistance-conduct/0.1.0.md» }
   { { Notion processor-in-ethos Number.{ 0 1 0 } } «notion/processor-in-ethos/0.1.0.md» }
-  { { Notion module-versioning Number.{ 0 3 0 } } «notion/module-versioning/0.3.0.md» } ]
+  { { Notion curriculum-edition Number.{ 0 1 0 } } «notion/curriculum-edition/0.1.0.md» } ]
