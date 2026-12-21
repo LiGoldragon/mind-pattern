@@ -165,7 +165,7 @@
   { { Notion design-conduct Number.{ 2 9 0 } } «notion/design-conduct/2.9.0.md» }
   { { Notion context-training Number.{ 0 1 0 } } «notion/context-training/0.1.0.md» }
   { { Notion context-discernment Number.{ 0 1 0 } } «notion/context-discernment/0.1.0.md» }
-  { { Notion curriculum-simplicity Number.{ 0 1 0 } } «notion/curriculum-simplicity/0.1.0.md» }
+  { { Notion curriculum-simplicity Number.{ 0 1 1 } } «notion/curriculum-simplicity/0.1.1.md» }
   { { Notion nexus-simplicity Number.{ 0 1 0 } } «notion/nexus-simplicity/0.1.0.md» }
   { { Notion positive-teaching Number.{ 0 1 0 } } «notion/positive-teaching/0.1.0.md» }
   { { Notion versioning Number.{ 0 2 0 } } «notion/versioning/0.2.0.md» }
