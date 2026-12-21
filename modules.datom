@@ -178,4 +178,5 @@
   { { Notion assistance-use Number.{ 0 2 0 } } «notion/assistance-use/0.2.0.md» }
   { { Notion subagents Number.{ 0 1 0 } } «notion/subagents/0.1.0.md» }
   { { Notion assistance-conduct Number.{ 0 1 0 } } «notion/assistance-conduct/0.1.0.md» }
-  { { Notion processor-in-ethos Number.{ 0 1 0 } } «notion/processor-in-ethos/0.1.0.md» } ]
+  { { Notion processor-in-ethos Number.{ 0 1 0 } } «notion/processor-in-ethos/0.1.0.md» }
+  { { Notion module-versioning Number.{ 0 3 0 } } «notion/module-versioning/0.3.0.md» } ]
