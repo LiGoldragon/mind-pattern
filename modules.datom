@@ -31,7 +31,6 @@
   { { Knowledge sol Number.{ 0 1 0 } } «knowledge/sol/0.1.0.md» }
   { { Knowledge sonnet Number.{ 0 1 0 } } «knowledge/sonnet/0.1.0.md» }
   { { Knowledge terra Number.{ 0 1 0 } } «knowledge/terra/0.1.0.md» }
-  { { Knowledge vocabulary Number.{ 0 1 0 } } «knowledge/vocabulary/0.1.0.md» }
   { { Knowledge visualizer-tools Number.{ 0 1 0 } } «knowledge/visualizer-tools/0.1.0.md» }
   { { Role book-description Number.{ 0 1 0 } } «role/book-description/0.1.0.md» }
   { { Role book-page-description Number.{ 0 1 0 } } «role/book-page-description/0.1.0.md» }
