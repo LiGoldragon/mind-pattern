@@ -48,7 +48,7 @@
   { { Role write-ordinary-description Number.{ 0 1 0 } } «role/write-ordinary-description/0.1.0.md» }
   { { Role write-trivial-description Number.{ 0 1 0 } } «role/write-trivial-description/0.1.0.md» }
   { { Notion delivery Number.{ 0 1 0 } } «notion/delivery/0.1.0.md» }
-  { { Notion faculty Number.{ 0 1 1 } } «notion/faculty/0.1.1.md» }
+  { { Notion faculty Number.{ 0 1 2 } } «notion/faculty/0.1.2.md» }
   { { Notion extensible-enum Number.{ 0 1 1 } } «notion/extensible-enum/0.1.1.md» }
   { { Notion heartbeat Number.{ 0 1 0 } } «notion/heartbeat/0.1.0.md» }
   { { Notion codex-server Number.{ 0 1 0 } } «notion/codex-server/0.1.0.md» }
@@ -59,11 +59,11 @@
   { { Notion design-handover Number.{ 0 6 0 } } «notion/design-handover/0.6.0.md» }
   { { Notion exchange-conduct Number.{ 0 5 0 } } «notion/exchange-conduct/0.5.0.md» }
   { { Notion edition Number.{ 0 3 0 } } «notion/edition/0.3.0.md» }
-  { { Notion ethos-signal Number.{ 0 1 1 } } «notion/ethos-signal/0.1.1.md» }
+  { { Notion ethos-signal Number.{ 0 1 2 } } «notion/ethos-signal/0.1.2.md» }
   { { Notion ethos-emission Number.{ 0 1 0 } } «notion/ethos-emission/0.1.0.md» }
-  { { Notion ethos-meta-signal Number.{ 0 1 1 } } «notion/ethos-meta-signal/0.1.1.md» }
+  { { Notion ethos-meta-signal Number.{ 0 1 2 } } «notion/ethos-meta-signal/0.1.2.md» }
   { { Notion ethos-matrix Number.{ 0 1 1 } } «notion/ethos-matrix/0.1.1.md» }
-  { { Notion translator Number.{ 0 2 0 } } «notion/translator/0.2.0.md» }
+  { { Notion translator Number.{ 0 2 1 } } «notion/translator/0.2.1.md» }
   { { Notion capsule-nexus Number.{ 1 1 0 } } «notion/capsule-nexus/1.1.0.md» }
   { { Notion harness-nexus Number.{ 1 1 0 } } «notion/harness-nexus/1.1.0.md» }
   { { Notion codex-harness-nexus Number.{ 1 0 0 } } «notion/codex-harness-nexus/1.0.0.md» }
@@ -75,7 +75,7 @@
   { { Notion loom Number.{ 0 2 0 } } «notion/loom/0.2.0.md» }
   { { Notion message-nexus Number.{ 0 1 0 } } «notion/message-nexus/0.1.0.md» }
   { { Notion capsule-nexus Number.{ 1 3 0 } } «notion/capsule-nexus/1.3.0.md» }
-  { { Notion loom Number.{ 0 3 0 } } «notion/loom/0.3.0.md» }
+  { { Notion loom Number.{ 0 3 2 } } «notion/loom/0.3.2.md» }
   { { Notion harness-nexus Number.{ 1 2 0 } } «notion/harness-nexus/1.2.0.md» }
   { { Notion codex-harness-nexus Number.{ 1 1 0 } } «notion/codex-harness-nexus/1.1.0.md» }
   { { Notion claude-harness-nexus Number.{ 0 2 0 } } «notion/claude-harness-nexus/0.2.0.md» }
@@ -103,38 +103,38 @@
   { { Notion codex-harness-nexus Number.{ 1 6 0 } } «notion/codex-harness-nexus/1.6.0.md» }
   { { Notion ethos-emission Number.{ 0 4 0 } } «notion/ethos-emission/0.4.0.md» }
   { { Notion ethos-digest Number.{ 0 3 0 } } «notion/ethos-digest/0.3.0.md» }
-  { { Notion ethos-trailing-sections Number.{ 0 1 1 } } «notion/ethos-trailing-sections/0.1.1.md» }
+  { { Notion ethos-trailing-sections Number.{ 0 1 3 } } «notion/ethos-trailing-sections/0.1.3.md» }
   { { Notion harness-nexus Number.{ 1 5 0 } } «notion/harness-nexus/1.5.0.md» }
   { { Notion codex-harness-nexus Number.{ 1 7 0 } } «notion/codex-harness-nexus/1.7.0.md» }
   { { Notion capsule-nexus Number.{ 1 7 0 } } «notion/capsule-nexus/1.7.0.md» }
-  { { Notion ethos-emission Number.{ 0 5 0 } } «notion/ethos-emission/0.5.0.md» }
-  { { Notion ethos-digest Number.{ 0 3 1 } } «notion/ethos-digest/0.3.1.md» }
+  { { Notion ethos-emission Number.{ 0 5 1 } } «notion/ethos-emission/0.5.1.md» }
+  { { Notion ethos-digest Number.{ 0 3 2 } } «notion/ethos-digest/0.3.2.md» }
   { { Notion harness-nexus Number.{ 1 6 0 } } «notion/harness-nexus/1.6.0.md» }
   { { Notion nexus Number.{ 1 7 0 } } «notion/nexus/1.7.0.md» }
   { { Notion datom-script Number.{ 0 1 0 } } «notion/datom-script/0.1.0.md» }
   { { Notion criomos Number.{ 0 1 0 } } «notion/criomos/0.1.0.md» }
-  { { Notion claude-harness-nexus Number.{ 0 5 1 } } «notion/claude-harness-nexus/0.5.1.md» }
-  { { Notion claude-nexus Number.{ 0 1 0 } } «notion/claude-nexus/0.1.0.md» }
+  { { Notion claude-harness-nexus Number.{ 0 5 2 } } «notion/claude-harness-nexus/0.5.2.md» }
+  { { Notion claude-nexus Number.{ 0 1 1 } } «notion/claude-nexus/0.1.1.md» }
   { { Notion translated-stream Number.{ 0 1 0 } } «notion/translated-stream/0.1.0.md» }
   { { Notion capsule-nexus Number.{ 1 8 0 } } «notion/capsule-nexus/1.8.0.md» }
   { { Notion types-and-traits-in-one-map Number.{ 0 1 0 } } «notion/types-and-traits-in-one-map/0.1.0.md» }
   { { Notion criomos Number.{ 0 3 0 } } «notion/criomos/0.3.0.md» }
-  { { Notion harness-nexus Number.{ 1 7 0 } } «notion/harness-nexus/1.7.0.md» }
+  { { Notion harness-nexus Number.{ 1 7 1 } } «notion/harness-nexus/1.7.1.md» }
   { { Notion nexus Number.{ 1 8 0 } } «notion/nexus/1.8.0.md» }
-  { { Notion codex-harness-nexus Number.{ 1 8 0 } } «notion/codex-harness-nexus/1.8.0.md» }
+  { { Notion codex-harness-nexus Number.{ 1 8 1 } } «notion/codex-harness-nexus/1.8.1.md» }
   { { Notion design-conduct Number.{ 2 8 0 } } «notion/design-conduct/2.8.0.md» }
   { { Notion exchange-thread Number.{ 0 2 0 } } «notion/exchange-thread/0.2.0.md» }
-  { { Notion message-nexus Number.{ 0 2 0 } } «notion/message-nexus/0.2.0.md» }
+  { { Notion message-nexus Number.{ 0 2 1 } } «notion/message-nexus/0.2.1.md» }
   { { Notion edition Number.{ 0 4 0 } } «notion/edition/0.4.0.md» }
   { { Notion applied-type-digest Number.{ 0 2 0 } } «notion/applied-type-digest/0.2.0.md» }
-  { { Notion harness-architecture Number.{ 0 1 0 } } «notion/harness-architecture/0.1.0.md» }
+  { { Notion harness-architecture Number.{ 0 1 1 } } «notion/harness-architecture/0.1.1.md» }
   { { Notion usage-balance Number.{ 0 1 0 } } «notion/usage-balance/0.1.0.md» }
-  { { Notion capsule-nexus Number.{ 1 9 0 } } «notion/capsule-nexus/1.9.0.md» }
-  { { Notion nexus Number.{ 1 9 0 } } «notion/nexus/1.9.0.md» }
+  { { Notion capsule-nexus Number.{ 1 9 2 } } «notion/capsule-nexus/1.9.2.md» }
+  { { Notion nexus Number.{ 1 9 1 } } «notion/nexus/1.9.1.md» }
   { { Notion nexus-reach Number.{ 0 2 0 } } «notion/nexus-reach/0.2.0.md» }
-  { { Notion nexus Number.{ 2 0 0 } } «notion/nexus/2.0.0.md» }
+  { { Notion nexus Number.{ 2 0 1 } } «notion/nexus/2.0.1.md» }
   { { Notion nexus-translator Number.{ 0 1 0 } } «notion/nexus-translator/0.1.0.md» }
-  { { Notion nexus-emission Number.{ 0 1 0 } } «notion/nexus-emission/0.1.0.md» }
+  { { Notion nexus-emission Number.{ 0 1 1 } } «notion/nexus-emission/0.1.1.md» }
   { { Notion nexus-meta Number.{ 0 1 0 } } «notion/nexus-meta/0.1.0.md» }
   { { Notion nexus-start Number.{ 0 1 0 } } «notion/nexus-start/0.1.0.md» }
   { { Notion nexus-place Number.{ 0 1 0 } } «notion/nexus-place/0.1.0.md» }
