@@ -1,7 +1,7 @@
 [ { { Knowledge astra Number.{ 0 1 0 } } «knowledge/astra/0.1.0.md» }
   { { Knowledge book Number.{ 0 1 0 } } «knowledge/book/0.1.0.md» }
   { { Knowledge chart-styling Number.{ 0 1 0 } } «knowledge/chart-styling/0.1.0.md» }
-  { { Knowledge claude-harness-nexus Number.{ 0 1 0 } } «knowledge/claude-harness-nexus/0.1.0.md» }
+  { { Knowledge claude-harness-nexus Number.{ 0 1 1 } } «knowledge/claude-harness-nexus/0.1.1.md» }
   { { Knowledge codex-flow-start Number.{ 0 1 0 } } «knowledge/codex-flow-start/0.1.0.md» }
   { { Knowledge codex-reset Number.{ 0 1 0 } } «knowledge/codex-reset/0.1.0.md» }
   { { Knowledge context-strata Number.{ 0 1 0 } } «knowledge/context-strata/0.1.0.md» }
@@ -10,7 +10,7 @@
   { { Knowledge development Number.{ 0 1 0 } } «knowledge/development/0.1.0.md» }
   { { Knowledge ethos Number.{ 0 1 0 } } «knowledge/ethos/0.1.0.md» }
   { { Knowledge fable Number.{ 0 1 0 } } «knowledge/fable/0.1.0.md» }
-  { { Knowledge flow-adoption Number.{ 0 1 0 } } «knowledge/flow-adoption/0.1.0.md» }
+  { { Knowledge flow-adoption Number.{ 0 1 1 } } «knowledge/flow-adoption/0.1.1.md» }
   { { Knowledge haiku Number.{ 0 1 0 } } «knowledge/haiku/0.1.0.md» }
   { { Knowledge lojix Number.{ 0 1 0 } } «knowledge/lojix/0.1.0.md» }
   { { Knowledge luna Number.{ 0 1 0 } } «knowledge/luna/0.1.0.md» }
@@ -52,17 +52,17 @@
   { { Notion extensible-enum Number.{ 0 1 1 } } «notion/extensible-enum/0.1.1.md» }
   { { Notion heartbeat Number.{ 0 1 0 } } «notion/heartbeat/0.1.0.md» }
   { { Notion codex-server Number.{ 0 1 0 } } «notion/codex-server/0.1.0.md» }
-  { { Notion message Number.{ 0 1 0 } } «notion/message/0.1.0.md» }
+  { { Notion message Number.{ 0 1 1 } } «notion/message/0.1.1.md» }
   { { Notion structural-enum Number.{ 0 1 0 } } «notion/structural-enum/0.1.0.md» }
   { { Notion ethos-declaration-delimiters Number.{ 0 1 0 } } «notion/ethos-declaration-delimiters/0.1.0.md» }
   { { Notion design-conduct Number.{ 2 7 0 } } «notion/design-conduct/2.7.0.md» }
   { { Notion design-handover Number.{ 0 6 0 } } «notion/design-handover/0.6.0.md» }
   { { Notion exchange-conduct Number.{ 0 5 0 } } «notion/exchange-conduct/0.5.0.md» }
   { { Notion edition Number.{ 0 3 0 } } «notion/edition/0.3.0.md» }
-  { { Notion ethos-signal Number.{ 0 1 0 } } «notion/ethos-signal/0.1.0.md» }
+  { { Notion ethos-signal Number.{ 0 1 1 } } «notion/ethos-signal/0.1.1.md» }
   { { Notion ethos-emission Number.{ 0 1 0 } } «notion/ethos-emission/0.1.0.md» }
-  { { Notion ethos-meta-signal Number.{ 0 1 0 } } «notion/ethos-meta-signal/0.1.0.md» }
-  { { Notion ethos-matrix Number.{ 0 1 0 } } «notion/ethos-matrix/0.1.0.md» }
+  { { Notion ethos-meta-signal Number.{ 0 1 1 } } «notion/ethos-meta-signal/0.1.1.md» }
+  { { Notion ethos-matrix Number.{ 0 1 1 } } «notion/ethos-matrix/0.1.1.md» }
   { { Notion translator Number.{ 0 2 0 } } «notion/translator/0.2.0.md» }
   { { Notion capsule-nexus Number.{ 1 1 0 } } «notion/capsule-nexus/1.1.0.md» }
   { { Notion harness-nexus Number.{ 1 1 0 } } «notion/harness-nexus/1.1.0.md» }
