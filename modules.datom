@@ -6,13 +6,13 @@
   { { Knowledge codex-reset Number.{ 0 1 0 } } knowledge/codex-reset/0.1.0.md }
   { { Knowledge context-strata Number.{ 0 1 0 } } knowledge/context-strata/0.1.0.md }
   { { Knowledge criomos Number.{ 0 1 0 } } knowledge/criomos/0.1.0.md }
-  { { Knowledge criomos-deploy Number.{ 0 1 0 } } knowledge/criomos-deploy/0.1.0.md }
+  { { Knowledge criomos-deploy Number.{ 0 2 0 } } knowledge/criomos-deploy/0.2.0.md }
   { { Knowledge development Number.{ 0 1 0 } } knowledge/development/0.1.0.md }
   { { Knowledge ethos Number.{ 0 1 0 } } knowledge/ethos/0.1.0.md }
   { { Knowledge fable Number.{ 0 1 0 } } knowledge/fable/0.1.0.md }
   { { Knowledge flow-adoption Number.{ 0 1 1 } } knowledge/flow-adoption/0.1.1.md }
   { { Knowledge haiku Number.{ 0 1 0 } } knowledge/haiku/0.1.0.md }
-  { { Knowledge lojix Number.{ 0 1 0 } } knowledge/lojix/0.1.0.md }
+  { { Knowledge lojix Number.{ 0 2 0 } } knowledge/lojix/0.2.0.md }
   { { Knowledge luna Number.{ 0 1 0 } } knowledge/luna/0.1.0.md }
   { { Knowledge model-descriptions Number.{ 0 1 0 } } knowledge/model-descriptions/0.1.0.md }
   { { Knowledge nix-rust-builds Number.{ 0 1 0 } } knowledge/nix-rust-builds/0.1.0.md }
