@@ -176,4 +176,4 @@
   { { Notion curriculum-edition Number.{ 0 1 0 } } notion/curriculum-edition/0.1.0.md }
   { { Notion caller-conduct Number.{ 0 1 0 } } notion/caller-conduct/0.1.0.md }
   { { Knowledge sanskrit Number.{ 0 1 0 } } skill/sanskrit/0.1.0.md }
-  { { Notion domain Number.{ 0 1 0 } } notion/domain/0.1.0.md } ]
+  { { Notion domain Number.{ 0 2 0 } } notion/domain/0.2.0.md } ]
