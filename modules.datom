@@ -1,7 +1,7 @@
 [ { { Knowledge astra Number.{ 0 1 0 } } knowledge/astra/0.1.0.md }
   { { Knowledge book Number.{ 0 1 1 } } knowledge/book/0.1.1.md }
   { { Knowledge chart-styling Number.{ 0 1 0 } } knowledge/chart-styling/0.1.0.md }
-  { { Knowledge claude-harness-nexus Number.{ 0 1 2 } } knowledge/claude-harness-nexus/0.1.2.md }
+  { { Knowledge claude-harness-nexus Number.{ 0 1 3 } } knowledge/claude-harness-nexus/0.1.3.md }
   { { Knowledge codex-flow-start Number.{ 0 1 0 } } knowledge/codex-flow-start/0.1.0.md }
   { { Knowledge codex-reset Number.{ 0 1 0 } } knowledge/codex-reset/0.1.0.md }
   { { Knowledge context-strata Number.{ 0 1 0 } } knowledge/context-strata/0.1.0.md }
