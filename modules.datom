@@ -22,7 +22,7 @@
   { { Knowledge opus Number.{ 0 1 0 } } knowledge/opus/0.1.0.md }
   { { Knowledge orchestrate Number.{ 0 1 0 } } knowledge/orchestrate/0.1.0.md }
   { { Knowledge pictures Number.{ 0 1 0 } } knowledge/pictures/0.1.0.md }
-  { { Knowledge psyche Number.{ 0 1 1 } } knowledge/psyche/0.1.1.md }
+  { { Knowledge psyche Number.{ 0 1 2 } } knowledge/psyche/0.1.2.md }
   { { Knowledge repositories Number.{ 0 1 0 } } knowledge/repositories/0.1.0.md }
   { { Knowledge root Number.{ 0 1 0 } } knowledge/root/0.1.0.md }
   { { Knowledge sanskrit-vocabulary Number.{ 0 1 0 } } knowledge/sanskrit-vocabulary/0.1.0.md }
@@ -49,10 +49,10 @@
   { { Role write-trivial-description Number.{ 0 1 0 } } role/write-trivial-description/0.1.0.md }
   { { Notion delivery Number.{ 0 1 1 } } notion/delivery/0.1.1.md }
   { { Notion faculty Number.{ 0 1 3 } } notion/faculty/0.1.3.md }
-  { { Notion extensible-enum Number.{ 0 1 2 } } notion/extensible-enum/0.1.2.md }
+  { { Notion extensible-enum Number.{ 0 1 3 } } notion/extensible-enum/0.1.3.md }
   { { Notion heartbeat Number.{ 0 1 0 } } notion/heartbeat/0.1.0.md }
   { { Notion codex-server Number.{ 0 1 0 } } notion/codex-server/0.1.0.md }
-  { { Notion message Number.{ 0 1 1 } } notion/message/0.1.1.md }
+  { { Notion message Number.{ 0 1 2 } } notion/message/0.1.2.md }
   { { Notion structural-enum Number.{ 0 1 0 } } notion/structural-enum/0.1.0.md }
   { { Notion logos-declaration-delimiters Number.{ 0 1 0 } } notion/logos-declaration-delimiters/0.1.0.md }
   { { Notion design-conduct Number.{ 2 7 0 } } notion/design-conduct/2.7.0.md }
@@ -95,12 +95,12 @@
   { { Notion nexus Number.{ 1 6 0 } } notion/nexus/1.6.0.md }
   { { Notion harness-nexus Number.{ 1 4 0 } } notion/harness-nexus/1.4.0.md }
   { { Notion codex-harness-nexus Number.{ 1 6 0 } } notion/codex-harness-nexus/1.6.0.md }
-  { { Notion logos-trailing-sections Number.{ 0 1 0 } } notion/logos-trailing-sections/0.1.0.md }
+  { { Notion logos-trailing-sections Number.{ 0 1 1 } } notion/logos-trailing-sections/0.1.1.md }
   { { Notion harness-nexus Number.{ 1 5 0 } } notion/harness-nexus/1.5.0.md }
   { { Notion codex-harness-nexus Number.{ 1 7 0 } } notion/codex-harness-nexus/1.7.0.md }
   { { Notion capsule-nexus Number.{ 1 7 0 } } notion/capsule-nexus/1.7.0.md }
-  { { Notion logos-emission Number.{ 0 1 0 } } notion/logos-emission/0.1.0.md }
-  { { Notion logos-digest Number.{ 0 1 0 } } notion/logos-digest/0.1.0.md }
+  { { Notion logos-emission Number.{ 0 1 1 } } notion/logos-emission/0.1.1.md }
+  { { Notion logos-digest Number.{ 0 1 1 } } notion/logos-digest/0.1.1.md }
   { { Notion harness-nexus Number.{ 1 6 0 } } notion/harness-nexus/1.6.0.md }
   { { Notion nexus Number.{ 1 7 0 } } notion/nexus/1.7.0.md }
   { { Notion datom-script Number.{ 0 1 1 } } notion/datom-script/0.1.1.md }
