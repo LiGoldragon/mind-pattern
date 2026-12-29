@@ -49,7 +49,7 @@
   { { Role write-trivial-description Number.{ 0 1 0 } } role/write-trivial-description/0.1.0.md }
   { { Notion delivery Number.{ 0 1 1 } } notion/delivery/0.1.1.md }
   { { Notion faculty Number.{ 0 1 3 } } notion/faculty/0.1.3.md }
-  { { Notion extensible-enum Number.{ 0 1 3 } } notion/extensible-enum/0.1.3.md }
+  { { Notion extensible-enum Number.{ 0 1 4 } } notion/extensible-enum/0.1.4.md }
   { { Notion heartbeat Number.{ 0 1 0 } } notion/heartbeat/0.1.0.md }
   { { Notion codex-server Number.{ 0 1 0 } } notion/codex-server/0.1.0.md }
   { { Notion message Number.{ 0 1 2 } } notion/message/0.1.2.md }
