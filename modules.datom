@@ -1,25 +1,25 @@
-[ { { Knowledge astra Number.{ 0 1 0 } } knowledge/astra/0.1.0.md }
+[ { { Knowledge astra Number.{ 0 1 1 } } knowledge/astra/0.1.1.md }
   { { Knowledge book Number.{ 0 1 1 } } knowledge/book/0.1.1.md }
   { { Knowledge chart-styling Number.{ 0 1 0 } } knowledge/chart-styling/0.1.0.md }
   { { Knowledge claude-harness-nexus Number.{ 0 1 3 } } knowledge/claude-harness-nexus/0.1.3.md }
   { { Knowledge codex-flow-start Number.{ 0 1 0 } } knowledge/codex-flow-start/0.1.0.md }
   { { Knowledge codex-reset Number.{ 0 1 0 } } knowledge/codex-reset/0.1.0.md }
-  { { Knowledge context-strata Number.{ 0 1 0 } } knowledge/context-strata/0.1.0.md }
+  { { Knowledge context-strata Number.{ 0 1 1 } } knowledge/context-strata/0.1.1.md }
   { { Knowledge criomos Number.{ 0 1 1 } } knowledge/criomos/0.1.1.md }
   { { Knowledge criomos-deploy Number.{ 0 2 1 } } knowledge/criomos-deploy/0.2.1.md }
   { { Knowledge development Number.{ 0 1 0 } } knowledge/development/0.1.0.md }
   { { Knowledge logos Number.{ 0 1 0 } } knowledge/logos/0.1.0.md }
-  { { Knowledge fable Number.{ 0 1 0 } } knowledge/fable/0.1.0.md }
+  { { Knowledge fable Number.{ 0 1 1 } } knowledge/fable/0.1.1.md }
   { { Knowledge flow-adoption Number.{ 0 1 1 } } knowledge/flow-adoption/0.1.1.md }
-  { { Knowledge haiku Number.{ 0 1 0 } } knowledge/haiku/0.1.0.md }
+  { { Knowledge haiku Number.{ 0 1 1 } } knowledge/haiku/0.1.1.md }
   { { Knowledge lojix Number.{ 0 2 0 } } knowledge/lojix/0.2.0.md }
-  { { Knowledge luna Number.{ 0 1 0 } } knowledge/luna/0.1.0.md }
-  { { Knowledge model-descriptions Number.{ 0 1 0 } } knowledge/model-descriptions/0.1.0.md }
+  { { Knowledge luna Number.{ 0 1 1 } } knowledge/luna/0.1.1.md }
+  { { Knowledge model-descriptions Number.{ 0 1 1 } } knowledge/model-descriptions/0.1.1.md }
   { { Knowledge nix-rust-builds Number.{ 0 1 1 } } knowledge/nix-rust-builds/0.1.1.md }
   { { Knowledge notion Number.{ 0 1 0 } } knowledge/notion/0.1.0.md }
   { { Knowledge handover Number.{ 0 1 0 } } knowledge/handover/0.1.0.md }
   { { Knowledge offload Number.{ 0 1 0 } } knowledge/offload/0.1.0.md }
-  { { Knowledge opus Number.{ 0 1 0 } } knowledge/opus/0.1.0.md }
+  { { Knowledge opus Number.{ 0 1 1 } } knowledge/opus/0.1.1.md }
   { { Knowledge orchestrate Number.{ 0 1 0 } } knowledge/orchestrate/0.1.0.md }
   { { Knowledge pictures Number.{ 0 1 0 } } knowledge/pictures/0.1.0.md }
   { { Knowledge psyche Number.{ 0 1 2 } } knowledge/psyche/0.1.2.md }
@@ -28,9 +28,9 @@
   { { Knowledge sanskrit-vocabulary Number.{ 0 1 0 } } knowledge/sanskrit-vocabulary/0.1.0.md }
   { { Knowledge search Number.{ 0 1 0 } } knowledge/search/0.1.0.md }
   { { Knowledge secrets Number.{ 0 1 0 } } knowledge/secrets/0.1.0.md }
-  { { Knowledge sol Number.{ 0 1 0 } } knowledge/sol/0.1.0.md }
-  { { Knowledge sonnet Number.{ 0 1 0 } } knowledge/sonnet/0.1.0.md }
-  { { Knowledge terra Number.{ 0 1 0 } } knowledge/terra/0.1.0.md }
+  { { Knowledge sol Number.{ 0 1 1 } } knowledge/sol/0.1.1.md }
+  { { Knowledge sonnet Number.{ 0 1 1 } } knowledge/sonnet/0.1.1.md }
+  { { Knowledge terra Number.{ 0 1 1 } } knowledge/terra/0.1.1.md }
   { { Knowledge visualizer-tools Number.{ 0 1 0 } } knowledge/visualizer-tools/0.1.0.md }
   { { Role book-description Number.{ 0 1 0 } } role/book-description/0.1.0.md }
   { { Role book-page-description Number.{ 0 1 0 } } role/book-page-description/0.1.0.md }
